@@ -1,11 +1,11 @@
 # Media
 
-Folder ini disiapkan untuk video demo proyek.
+Folder ini berisi video demo proyek.
 
-## Slot yang tersedia
+## Daftar video
 
-| File | Proyek | Status |
+| File | Proyek | Keterangan |
 | --- | --- | --- |
-| `ubee-demo.mp4` | UBee Market | Menunggu video demo dari pemilik (tanpa audio) |
+| `ubee-demo.mp4` | UBee Market | 39 detik, 1920 x 1080, H.264, tanpa audio |
 
-Setelah file video ditambahkan, tautan dapat dipasang di [dokumen UBee Market](../projects/ubee-market.md).
+Video ini dipasang di [dokumen UBee Market](../projects/ubee-market.md).

@@ -77,7 +77,11 @@ Prinsip keamanan yang diterapkan:
 
 ## Video demo
 
-Video demo sedang disiapkan. Slot file: [`docs/media/ubee-demo.mp4`](../media/README.md).
+Durasi 39 detik, 1920 x 1080, tanpa audio.
+
+[![Tonton video demo UBee Market](../screenshots/ubee-home.jpg)](../media/ubee-demo.mp4)
+
+[Unduh atau buka video demo (MP4, 2,4 MB)](../media/ubee-demo.mp4)
 
 ## Catatan
 
