@@ -16,29 +16,6 @@ Prinsipnya:
 3. Tidak ada URL repository privat yang ditautkan dari showcase maupun dari website portofolio.
 4. Tautan proyek dari website portofolio hanya mengarah ke halaman case study di repository ini.
 
-## Website portofolio
-
-Website berupa satu halaman statis tanpa build step.
-
-```text
-index.html        struktur halaman dan konten
-tokens.css        token warna, tipografi, dan jarak
-base.css          aturan dasar
-site.css          gaya per bagian halaman
-app.js            perilaku kecil di sisi klien
-assets/           foto profil, screenshot, favicon
-```
-
-Alur tampilan:
-
-- Hero menampilkan ringkasan dan statistik singkat.
-- Projects memuat satu artikel utama dan tiga kartu proyek.
-- Credentials berupa tabel dengan toggle untuk menampilkan lebih banyak baris.
-- About, Record, dan Contact melengkapi profil, publikasi, penghargaan, dan kontak.
-- JavaScript hanya menangani salin email, menu mobile, urutan animasi tabel, dan reset posisi saat reload. Tidak ada framework dan tidak ada permintaan jaringan ke backend.
-
-Website dapat dihosting di layanan static hosting mana pun.
-
 ## Rasa
 
 Aplikasi single-page React dengan state global dan penyimpanan browser.
